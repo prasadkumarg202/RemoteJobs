@@ -1,7 +1,11 @@
 {
   "compilerOptions": {
     "target": "ES2022",
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "allowJs": false,
     "skipLibCheck": true,
     "strict": true,
@@ -12,16 +16,40 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "allowImportingTsExtensions": true,
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "incremental": true,
-    "plugins": [{ "name": "next" }],
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
     "baseUrl": ".",
     "paths": {
-      "@/*": ["./*"],
-      "@engine": ["./supabase/functions/_shared/engine/index.ts"],
-      "@engine/*": ["./supabase/functions/_shared/engine/*"]
+      "@/*": [
+        "./*"
+      ],
+      "@engine": [
+        "./supabase/functions/_shared/engine/index.ts"
+      ],
+      "@engine/*": [
+        "./supabase/functions/_shared/engine/*"
+      ]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules", ".open-next", "supabase/functions/sync-*", "supabase/functions/expire-jobs", "supabase/functions/embed-jobs", "supabase/functions/_shared/serve-sync.ts", "supabase/functions/_shared/supabase-admin.ts"]
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    ".open-next",
+    "supabase/functions/sync-*",
+    "supabase/functions/expire-jobs",
+    "supabase/functions/embed-jobs",
+    "supabase/functions/_shared/serve-sync.ts",
+    "supabase/functions/_shared/supabase-admin.ts"
+  ]
 }
